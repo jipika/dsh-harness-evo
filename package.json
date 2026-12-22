@@ -41,5 +41,17 @@
   "engines": {
     "dsh": ">=0.3.0-rc.4",
     "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-harness-evo.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-harness-evo#readme",
+  "bugs": {
+    "url": "https://github.com/jipika/dsh-harness-evo/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
   }
 }
