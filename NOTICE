@@ -1,0 +1,18 @@
+NOTICE
+
+dsh-harness-evo
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Design references and adapted patterns (both Apache-2.0):
+1. WangDai1/dsh-harness-loop (https://github.com/WangDai1/dsh-harness-loop)
+   - Lightweight zero-dependency ESM Host plugin layout for DeepSeek Harness
+   - Public-contract event folding, model routing, and runtime skill registration pattern
+2. google-research/harness2 (https://github.com/google-research/harness2)
+   - Dual-track INV (invariant procedure) / DOM (domain practice) reflection separation
+   - EVIDENCE_BOUNDARY and ANSWER_FREE anti-injection / anti-overfitting prompts
+   - Deterministic hash-shuffled anonymized selection allowing unmodified base retention
+   - Four-state attribution verdicts (helped / hurt / no_effect / confounded) and NO_ENTRY discipline
+   - Domain-scoped experience library with INDEX.md and cue/lesson/evidence records
+   - Always-on prose budget discipline and on-demand skill autotrigger convention
+
+This project is an independent community plugin and is not affiliated with Google LLC or DeepSeek.

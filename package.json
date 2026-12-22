@@ -1,0 +1,45 @@
+{
+  "name": "dsh-harness-evo",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Friction-gated, cache-safe Harness² self-improvement plugin for DeepSeek Harness: dual-track INV/DOM reflection, redacted trajectories, blind anonymized Propose–Probe–Compose with 4-state attribution, and domain-scoped experience routing.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "harness2",
+    "self-improvement",
+    "agent"
+  ],
+  "license": "Apache-2.0",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "cordis.patch.yml",
+    "locale/",
+    "icon.svg",
+    "README.md",
+    "docs/",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check index.js && node --check lib/util.js && node --check lib/transcript.js && node --check lib/surface.js && node --check lib/store.js && node --check lib/reflector.js && node --check lib/probe.js && node --check lib/engine.js"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.4",
+    "node": ">=22"
+  }
+}
